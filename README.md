@@ -69,6 +69,8 @@ API use is billed by each service and is separate from ChatGPT Plus or Claude Pr
 - Chats and generated files are kept in `%APPDATA%\Unai\unai`. They stay there if you uninstall, so delete that folder too if you want everything gone.
 - Audio and video you hand to Claude are uploaded to your own Anthropic account and stay there until you delete them.
 
+Read more in the [privacy policy](PRIVACY.md).
+
 ## License
 
 After 14 days you need a license to send new prompts. You can still open your chats and files. A license is for one person, on their own computers, and does not expire. [Buy one here](https://www.emiljohansson.info/en/softwares/unai#buy) and the key arrives by email. The [terms of purchase](https://www.emiljohansson.info/en/terms) apply.
