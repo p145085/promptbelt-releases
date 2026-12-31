@@ -1,8 +1,8 @@
 # Privacy policy
 
-Last updated 31 December 2026. Also on [emiljohansson.info](https://www.emiljohansson.info/en/privacy), and [in Swedish](https://www.emiljohansson.info/privacy).
+Last updated 1 January 2027. Also on [emiljohansson.info](https://www.emiljohansson.info/en/privacy), and [in Swedish](https://www.emiljohansson.info/privacy).
 
-This page describes what personal data I process when you visit emiljohansson.info, use Unai, contact me or buy something, why I do it and what rights you have.
+This page describes what personal data I process when you visit emiljohansson.info, use Promptbelt, contact me or buy something, why I do it and what rights you have.
 
 ## Data controller
 
@@ -24,17 +24,17 @@ I keep messages while the matter is open and delete them no later than two years
 
 The form is sent to my email through Resend. Cloudflare Turnstile protects the form against spam and gets your IP address and technical information about your browser. Legal basis: legitimate interest in stopping spam.
 
-## When you use Unai
+## When you use Promptbelt
 
-Unai is a program that runs on your computer. It needs no account and sends no statistics or usage data to me. Your chats, files and settings are saved on your computer, and your API keys are encrypted by Windows.
+Promptbelt (formerly called Unai) is a program that runs on your computer. It needs no account and sends no statistics or usage data to me. Your chats, files and settings are saved on your computer, and your API keys are encrypted by Windows.
 
 What you write and attach is sent straight from your computer to the AI service you choose, when you press Send or start a workflow: Anthropic (Claude), OpenAI, Google (Gemini), ElevenLabs, or a server of your own that you have entered. If an AI cannot listen to audio, the audio may first be sent to another connected service that writes it down, and the attachment then says so. The services process the data under their own terms and your agreement with them. To stop sharing data with a service, remove its key in the settings.
 
 Local models run on your computer, and what you write to them stays there. Searching for or downloading models contacts Hugging Face and Ollama, which then get your IP address.
 
-You can report inappropriate content from an AI to me in Unai. What is shown in the report is then sent: which AI it concerns, the reason, your description, the AI's reply if you choose to include it, and your email address if you give it. The report is sent through Cloudflare and Resend to my email, and is deleted no later than two years after the matter has closed. Legal basis: legitimate interest in being able to act on inappropriate content.
+You can report inappropriate content from an AI to me in Promptbelt. What is shown in the report is then sent: which AI it concerns, the reason, your description, the AI's reply if you choose to include it, and your email address if you give it. The report is sent through Cloudflare and Resend to my email, and is deleted no later than two years after the matter has closed. Legal basis: legitimate interest in being able to act on inappropriate content.
 
-To delete everything Unai has saved, remove its data folder. In the version from Microsoft Store it is removed when you uninstall.
+To delete everything Promptbelt has saved, remove its data folder. In the version from Microsoft Store it is removed when you uninstall.
 
 ## When you visit the website
 
