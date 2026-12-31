@@ -1,10 +1,10 @@
 <p align="center"><img src="images/icon.png" width="96" alt=""></p>
-<h1 align="center">Unai</h1>
+<h1 align="center">Promptbelt</h1>
 <p align="center"><b>One window for all your AIs.</b><br>Do more with less: let Claude, OpenAI, Gemini, ElevenLabs and local models work together, over a single prompt.</p>
 <p align="center">
-  <a href="https://github.com/p145085/unai-releases/releases/latest/download/Unai-Setup.exe"><b>Download for Windows</b></a> ·
-  <a href="https://www.emiljohansson.info/en/softwares/unai">Watch the demo</a> ·
-  <a href="https://www.emiljohansson.info/en/softwares/unai#buy">Buy a license</a>
+  <a href="https://github.com/p145085/promptbelt-releases/releases/latest/download/Promptbelt-Setup.exe"><b>Download for Windows</b></a> ·
+  <a href="https://www.emiljohansson.info/en/softwares/promptbelt">Watch the demo</a> ·
+  <a href="https://www.emiljohansson.info/en/softwares/promptbelt#buy">Buy a license</a>
 </p>
 
 ![One message shared between Claude, ChatGPT and Gemini](images/team-of-ais.jpg)
@@ -17,20 +17,20 @@ This page holds the installer and is the place to report problems. The source co
 
 - **Put several AIs to work with one message.** "Build a budget in Excel, have ChatGPT review it, and let Gemini sum it up." You see the plan first, and nothing runs until you press Run workflow.
 - **Hand over your work.** Click another AI and whatever you have open goes along to a new chat. Nothing is sent until you press Send.
-- **Make images, video, speech and code.** The result opens in the right viewer. If the AI you picked can't make it, Unai switches to one that can.
+- **Make images, video, speech and code.** The result opens in the right viewer. If the AI you picked can't make it, Promptbelt switches to one that can.
 - **See and share documents.** Preview PDF, Word, Excel and PowerPoint files, and hand them to any AI that can chat.
-- **Run AI on your own PC.** Find free models that suit your hardware and download them from Hugging Face, all inside Unai.
+- **Run AI on your own PC.** Find free models that suit your hardware and download them from Hugging Face, all inside Promptbelt.
 - **Run code right there.** Open as many PowerShell terminals as you like, name them, and attach their output to a chat.
 - **Keep order.** Chats are listed under their AI, and what the AIs make can be sorted into folders. Browse your PC, bookmark folders and attach several files at once.
 
 | | |
 |---|---|
-| ![A picture from OpenAI turned into a film by Gemini](images/handoff.jpg) | ![An Excel budget open in Unai](images/documents.jpg) |
+| ![A picture from OpenAI turned into a film by Gemini](images/handoff.jpg) | ![An Excel budget open in Promptbelt](images/documents.jpg) |
 | ![A script running in the terminal](images/terminal.jpg) | ![Local models matched to the computer](images/local.jpg) |
 
-The pictures are from the [demo](https://www.emiljohansson.info/en/softwares/unai), recorded in the app with answers saved in advance.
+The pictures are from the [demo](https://www.emiljohansson.info/en/softwares/promptbelt), recorded in the app with answers saved in advance.
 
-## What each AI can do in Unai
+## What each AI can do in Promptbelt
 
 | | Claude | OpenAI | Gemini | ElevenLabs | Local |
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Transcripts are made by OpenAI, Gemini or ElevenLabs, so they need a key for one
 
 ## Get started
 
-1. [Download the installer](https://github.com/p145085/unai-releases/releases/latest/download/Unai-Setup.exe) (132 MB) and run it.
+1. [Download the installer](https://github.com/p145085/promptbelt-releases/releases/latest/download/Promptbelt-Setup.exe) (132 MB) and run it.
 2. Windows may warn about an unknown publisher, because the app is not signed yet. Choose **More info**, then **Run anyway**. You can [check the file](#check-the-download) first.
 3. A guide opens the first time and helps you connect your AIs. It shows where to sign up, where to get the key, and checks that it works. One AI is enough to start. You find the guide again under **Help > Connect your AIs**.
 
@@ -63,32 +63,32 @@ API use is billed by each service and is separate from ChatGPT Plus or Claude Pr
 
 ## Your data
 
-- Prompts and files go straight from your PC to the AI you pick. They never pass through a server of ours, and Unai needs no account.
+- Prompts and files go straight from your PC to the AI you pick. They never pass through a server of ours, and Promptbelt needs no account.
 - API keys are encrypted by Windows. They stay on your PC and are only used to sign in to the service they belong to.
 - Finding and downloading local models contacts huggingface.co. What you write to a model running on your PC stays there.
-- Chats and generated files are kept in `%APPDATA%\Unai\unai`. They stay there if you uninstall, so delete that folder too if you want everything gone.
+- Chats and generated files are kept in `%APPDATA%\Promptbelt\unai`, or in `%APPDATA%\Unai\unai` if you used the app when it was called Unai. They stay there if you uninstall, so delete that folder too if you want everything gone.
 - Audio and video you hand to Claude are uploaded to your own Anthropic account and stay there until you delete them.
 
 Read more in the [privacy policy](PRIVACY.md).
 
 ## License
 
-After 14 days you need a license to send new prompts. You can still open your chats and files. A license is for one person, on their own computers, and does not expire. [Buy one here](https://www.emiljohansson.info/en/softwares/unai#buy) and the key arrives by email. The [terms of purchase](https://www.emiljohansson.info/en/terms) apply.
+After 14 days you need a license to send new prompts. You can still open your chats and files. A license is for one person, on their own computers, and does not expire. [Buy one here](https://www.emiljohansson.info/en/softwares/promptbelt#buy) and the key arrives by email. The [terms of purchase](https://www.emiljohansson.info/en/terms) apply.
 
 ## Updates
 
-Unai does not update itself. Choose **Watch → Custom → Releases** at the top of this page to hear about new versions, then run the new installer over the old one. Your chats, keys and license are kept.
+Promptbelt does not update itself. Choose **Watch → Custom → Releases** at the top of this page to hear about new versions, then run the new installer over the old one. Your chats, keys and license are kept.
 
 ## Check the download
 
-Each [release](https://github.com/p145085/unai-releases/releases) lists the installer's SHA-256. Compare it with yours in PowerShell:
+Each [release](https://github.com/p145085/promptbelt-releases/releases) lists the installer's SHA-256. Compare it with yours in PowerShell:
 
 ```powershell
-Get-FileHash .\Unai-Setup.exe
+Get-FileHash .\Promptbelt-Setup.exe
 ```
 
 ## Problems or ideas
 
-[Open an issue](https://github.com/p145085/unai-releases/issues) or write to [emil@emiljohansson.info](mailto:emil@emiljohansson.info). Never include your API keys or license key in an issue: everyone can read it.
+[Open an issue](https://github.com/p145085/promptbelt-releases/issues) or write to [emil@emiljohansson.info](mailto:emil@emiljohansson.info). Never include your API keys or license key in an issue: everyone can read it.
 
-Unai is made by [Emil Johansson IT Konsult](https://www.emiljohansson.info/en) and is not affiliated with Anthropic, OpenAI, Google, ElevenLabs, Hugging Face or Ollama.
+Promptbelt is made by [Emil Johansson IT Konsult](https://www.emiljohansson.info/en) and is not affiliated with Anthropic, OpenAI, Google, ElevenLabs, Hugging Face or Ollama.
