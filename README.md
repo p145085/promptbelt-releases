@@ -7,9 +7,9 @@
   <a href="https://www.emiljohansson.info/en/softwares/unai#buy">Buy a license</a>
 </p>
 
-![One message shared between Claude, ChatGPT and Gemini](images/workflow.jpg)
+![One message shared between Claude, ChatGPT and Gemini](images/team-of-ais.jpg)
 
-Free for 14 days with every feature, then $25 (249 kr) once. No subscription and no sign-up.
+Free for 14 days with every feature, then $39 (399 kr) once. No subscription and no sign-up.
 
 This page holds the installer and is the place to report problems. The source code is not published.
 
