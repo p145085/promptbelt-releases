@@ -2,12 +2,14 @@
 <h1 align="center">Promptbelt</h1>
 <p align="center"><b>One window for all your AIs.</b><br>Do more with less: let Claude, OpenAI, Gemini, ElevenLabs and local models work together, over a single prompt.</p>
 <p align="center">
-  <a href="https://github.com/p145085/promptbelt-releases/releases/latest/download/Promptbelt-Setup.exe"><b>Download for Windows</b></a> ·
-  <a href="https://www.emiljohansson.info/en/softwares/promptbelt">Watch the demo</a> ·
-  <a href="https://www.emiljohansson.info/en/softwares/promptbelt#buy">Buy a license</a>
+  <a href="https://github.com/p145085/promptbelt-releases/releases/latest/download/Unai-Setup.exe"><b>Download for Windows</b></a> ·
+  <a href="https://www.emiljohansson.info/en/softwares/unai">Watch the demo</a> ·
+  <a href="https://www.emiljohansson.info/en/softwares/unai#buy">Buy a license</a>
 </p>
 
 ![One message shared between Claude, ChatGPT and Gemini](images/team-of-ais.jpg)
+
+**Promptbelt was called Unai until January 2027.** The download still has the old name until version 2.0 is out. Your chats, keys and license will carry over.
 
 Free for 14 days with every feature, then $39 (399 kr) once. No subscription and no sign-up.
 
@@ -28,7 +30,7 @@ This page holds the installer and is the place to report problems. The source co
 | ![A picture from OpenAI turned into a film by Gemini](images/handoff.jpg) | ![An Excel budget open in Promptbelt](images/documents.jpg) |
 | ![A script running in the terminal](images/terminal.jpg) | ![Local models matched to the computer](images/local.jpg) |
 
-The pictures are from the [demo](https://www.emiljohansson.info/en/softwares/promptbelt), recorded in the app with answers saved in advance.
+The pictures are from the [demo](https://www.emiljohansson.info/en/softwares/unai), recorded in the app with answers saved in advance.
 
 ## What each AI can do in Promptbelt
 
@@ -49,7 +51,7 @@ Transcripts are made by OpenAI, Gemini or ElevenLabs, so they need a key for one
 
 ## Get started
 
-1. [Download the installer](https://github.com/p145085/promptbelt-releases/releases/latest/download/Promptbelt-Setup.exe) (132 MB) and run it.
+1. [Download the installer](https://github.com/p145085/promptbelt-releases/releases/latest/download/Unai-Setup.exe) (132 MB) and run it.
 2. Windows may warn about an unknown publisher, because the app is not signed yet. Choose **More info**, then **Run anyway**. You can [check the file](#check-the-download) first.
 3. A guide opens the first time and helps you connect your AIs. It shows where to sign up, where to get the key, and checks that it works. One AI is enough to start. You find the guide again under **Help > Connect your AIs**.
 
@@ -73,7 +75,7 @@ Read more in the [privacy policy](PRIVACY.md).
 
 ## License
 
-After 14 days you need a license to send new prompts. You can still open your chats and files. A license is for one person, on their own computers, and does not expire. [Buy one here](https://www.emiljohansson.info/en/softwares/promptbelt#buy) and the key arrives by email. The [terms of purchase](https://www.emiljohansson.info/en/terms) apply.
+After 14 days you need a license to send new prompts. You can still open your chats and files. A license is for one person, on their own computers, and does not expire. [Buy one here](https://www.emiljohansson.info/en/softwares/unai#buy) and the key arrives by email. The [terms of purchase](https://www.emiljohansson.info/en/terms) apply.
 
 ## Updates
 
@@ -84,7 +86,7 @@ Promptbelt does not update itself. Choose **Watch → Custom → Releases** at t
 Each [release](https://github.com/p145085/promptbelt-releases/releases) lists the installer's SHA-256. Compare it with yours in PowerShell:
 
 ```powershell
-Get-FileHash .\Promptbelt-Setup.exe
+Get-FileHash .\Unai-Setup.exe
 ```
 
 ## Problems or ideas
